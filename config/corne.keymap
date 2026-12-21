@@ -31,11 +31,11 @@
                         bindings = <
 // -----------------------------------------------------------------------------------------------------------------------------------
 // |         |    Q       |    W     |    E     |   L4/R  |    T    |         |    Y    |    U    |    I    |    O    |     P      |         |
-// |   ESC   | SHIFT A    |  ALT/S   |  CMD/D   |   L1/F  |    G    |         |    H    |    J    |  CMD/K  |  ALT/L  |  SHIFT ;   |         |
+// |         | SHIFT A    |  ALT/S   |  CMD/D   |   L1/F  |    G    |         |    H    |    J    |  CMD/K  |  ALT/L  |  SHIFT ;   |         |
 // |         |  CTRL/Z    |    X     |    C     |    V    |    B    |         |    N    |    M    |    ,    |    .    |   CTRL /   |         |
 //                                   |    L2    |   ENT   |    L3   |         |   BKSP  |   SPC   |         |
    &trans    &kp Q        &kp W      &kp E      &lt 4 R   &kp T               &kp Y     &kp U     &kp I     &kp O      &kp P           &trans
-   &kp ESC   &hm LSHIFT A &hm LALT S &hm LCMD D &lt 1 F   &kp G               &kp H     &kp J    &hm RCMD K &hm RALT L &hm RSHIFT SEMI &trans
+   &trans   &hm LSHIFT A &hm LALT S &hm LCMD D &lt 1 F   &kp G               &kp H     &kp J    &hm RCMD K &hm RALT L &hm RSHIFT SEMI &trans
    &trans    &mt LCTRL Z  &kp X      &kp C      &kp V     &kp B               &kp N     &kp M     &kp COMMA &kp DOT    &mt RCTRL FSLH  &trans
                                      &mo 2      &kp RET   &mo 3               &kp BSPC  &kp SPACE &trans
                         >;
@@ -43,13 +43,13 @@
                 nav_layer {
 // -----------------------------------------------------------------------------------------------------------------------------------
 // |         |         |         |         |         |         |         |  HOME   |  PG_DN  |  PG_UP  |   END   |         |         |
-// |         |         |         |         |         |         |         |  LEFT   |  DOWN   |    UP   |  RIGHT  |         |         |
-// |         |         |         |         |         |         |         |         |         |         |   TAB   |         |         |
+// |         |  TAB    |         |         |  ESC    |         |         |  LEFT   |  DOWN   |    UP   |  RIGHT  |         |         |
+// |         |         |         |         |         |         |         |         |         |         |         |         |         |
 //                               |         |         |         |         |         |         |         |
                         bindings = <
    &trans    &trans    &trans    &trans    &trans    &trans              &kp HOME  &kp PG_DN &kp PG_UP &kp END   &trans    &trans
-   &trans    &trans    &trans    &trans    &trans    &trans              &kp LEFT  &kp DOWN  &kp UP    &kp RIGHT &trans    &trans
-   &trans    &trans    &trans    &trans    &trans    &trans              &trans    &trans    &trans    &kp TAB   &trans    &trans
+   &trans    &kp TAB   &trans    &trans    &kp ESC   &trans              &kp LEFT  &kp DOWN  &kp UP    &kp RIGHT &trans    &trans
+   &trans    &trans    &trans    &trans    &trans    &trans              &trans    &trans    &trans    &trans    &trans    &trans
                                  &trans    &trans    &trans              &trans    &trans    &trans
                         >;
                 };
