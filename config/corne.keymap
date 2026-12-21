@@ -43,12 +43,12 @@
                 nav_layer {
 // -----------------------------------------------------------------------------------------------------------------------------------
 // |         |         |         |         |         |         |         |  HOME   |  PG_DN  |  PG_UP  |   END   |         |         |
-// |         |  TAB    |         |         |  ESC    |         |         |  LEFT   |  DOWN   |    UP   |  RIGHT  |         |         |
+// |         |  TAB    |         |   ESC   |         |         |         |  LEFT   |  DOWN   |    UP   |  RIGHT  |         |         |
 // |         |         |         |         |         |         |         |         |         |         |         |         |         |
 //                               |         |         |         |         |         |         |         |
                         bindings = <
    &trans    &trans    &trans    &trans    &trans    &trans              &kp HOME  &kp PG_DN &kp PG_UP &kp END   &trans    &trans
-   &trans    &kp TAB   &trans    &trans    &kp ESC   &trans              &kp LEFT  &kp DOWN  &kp UP    &kp RIGHT &trans    &trans
+   &trans    &kp TAB   &trans    &kp ESC   &trans    &trans              &kp LEFT  &kp DOWN  &kp UP    &kp RIGHT &trans    &trans
    &trans    &trans    &trans    &trans    &trans    &trans              &trans    &trans    &trans    &trans    &trans    &trans
                                  &trans    &trans    &trans              &trans    &trans    &trans
                         >;
